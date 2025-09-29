@@ -1,0 +1,54 @@
+
+.topnav .search-container {
+  float: right;
+  padding: 6px;
+}
+.right-bar{
+  float: right;
+  padding-right:16px;
+  margin-right: 30px;
+}
+.left-bar{
+    padding-left:16px;
+    padding-right: 20px;
+
+}
+
+.required:after{
+    content:"*";
+    color: red;
+
+}
+h1{
+      text-align: center;
+      color: black;
+      font-family: 'Times New Roman', Times, serif;
+
+}
+
+
+.button-container{
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin: 20px;
+  gap: 500px;
+
+
+}
+.left-content{
+  margin-right: 700px;
+  padding-right: 5px;
+  display: flex;
+  gap: 10px;
+  
+
+}
+.search-form{
+  display: flex;
+  gap: 5px;
+}
+
+.submit-button{
+  background-color: #078d3f;
+}
